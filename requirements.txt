@@ -1,0 +1,9 @@
+pandas
+numpy
+xgboost
+yfinance
+matplotlib
+seaborn
+scipy
+scikit-learn
+tqdm

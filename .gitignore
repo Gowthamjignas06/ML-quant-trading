@@ -1,0 +1,21 @@
+# Data
+Live_Data/
+*.us.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Plots generated at runtime (keep curated ones in images/ instead)
+*.png
+*.pdf
+!images/*.png
+!images/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
