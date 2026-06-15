@@ -54,8 +54,8 @@ This project builds an end-to-end research pipeline for a multi-asset equity str
 
 ### Installation
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Gowthamjignas06/ML-quant-trading.git
+cd ML-quant-trading
 pip install -r requirements.txt
 ```
 
